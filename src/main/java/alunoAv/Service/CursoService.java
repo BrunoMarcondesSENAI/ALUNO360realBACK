@@ -34,7 +34,7 @@ public class CursoService {
 		cursoExistente.setNome(curso.getNome());
 		cursoExistente.setArea(curso.getArea());
 		cursoExistente.setCargaHoraria(curso.getCargaHoraria());
-		cursoExistente.setIntituicao(curso.getIntituicao());
+		cursoExistente.setInstituicao(curso.getInstituicao());
 		cursoExistente.setNivel(curso.getNivel());
 		cursoExistente.setStatus(curso.getStatus());
 		

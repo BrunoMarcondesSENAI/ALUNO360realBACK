@@ -17,7 +17,7 @@ public class Curso {
 	
 	private String nome;
 	
-	private String intituicao;
+	private String instituicao;
 	
 	private String cargaHoraria;
 	
